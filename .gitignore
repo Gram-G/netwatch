@@ -1,0 +1,20 @@
+# Private alert address
+ntfy.txt
+.env
+
+# Databases (list of programs and connections on this PC)
+*.db
+*.db-*
+*.sqlite*
+
+# Logs and screenshots that can show programs or alerts
+*.log
+*log*.txt
+*.png
+*.jpg
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc

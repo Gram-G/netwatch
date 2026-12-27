@@ -24,7 +24,7 @@ I changed sigcheck.py to check the package when an app file has no signature of 
 
 ## Testing
 
-faketest.py makes netwatch forget two programs:
+check_alerts.py makes netwatch forget two programs:
 
 | Test | Expected | Result |
 |---|---|---|
